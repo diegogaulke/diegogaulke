@@ -1,9 +1,6 @@
 <div align="center">
 
 # DIEGO B. GAULKE
-<div align="center">
-
-# DIEGO B. GAULKE
 
 **Arquiteto de Soluções • Arquiteto de Software • Engenheiro Backend Sênior**
 
