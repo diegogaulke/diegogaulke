@@ -35,17 +35,22 @@
 
 ---
 
+## 📝 Artigos Técnicos e Palestras (TDC)
+
+Publicações de **Diego Bernardes Gaulke** sobre arquitetura em escala, inovação, **SRE** (*Site Reliability Engineering* — Engenharia de Confiabilidade de Sites) e transformação digital:
+
+- [Como lançamos 5 produtos em menos de 90 dias cada dentro de uma gigante de crédito: arquitetura, compliance e cultura de startup — Diego Bernardes Gaulke](https://medium.com/@diegobernardesgaulke/diego-bernardes-gaulke-startup-interna-credito-america-latina-tdc-d0935cedf56d)
+- [Transformação Digital na Prática: o que aprendi liderando modernizações em grandes empresas (TDC Florianópolis) — Diego Bernardes Gaulke](https://medium.com/@diegobernardesgaulke/transformação-digital-tdc-floripa-2019-10ec477975ff)
+
+---
+
 ## 🌐 Canais Oficiais, Artigos e Palestras
 
 Acompanhe publicações técnicas, arquiteturas de referência e apresentações de **Diego Bernardes Gaulke**:
 
 - **Site Oficial & Currículo Interativo:** <a href="https://diegogaulke.github.io" rel="me">Diego Bernardes Gaulke — Portfólio e Trajetória</a>
 - **GitHub:** <a href="https://github.com/diegogaulke" rel="me">github.com/diegogaulke</a>
-<!-- Descomente os links abaixo assim que criarmos cada perfil -->
-<!-- - **Artigos Técnicos (Medium):** <a href="https://medium.com/@diegogaulke" rel="me">medium.com/@diegogaulke</a> -->
-<!-- - **Comunidade Dev (Dev.to):** <a href="https://dev.to/diegogaulke" rel="me">dev.to/diegogaulke</a> -->
-<!-- - **Palestras e Slides (Speaker Deck):** <a href="https://speakerdeck.com/diegogaulke" rel="me">speakerdeck.com/diegogaulke</a> -->
-<!-- - **Vídeos e Arquitetura (YouTube):** <a href="https://www.youtube.com/@diegogaulke" rel="me">youtube.com/@diegogaulke</a> -->
+- **Artigos Técnicos (Medium):** <a href="https://medium.com/@diegobernardesgaulke" rel="me">medium.com/@diegobernardesgaulke</a>
 
 ---
 
