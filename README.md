@@ -41,6 +41,7 @@ Publicações de **Diego Bernardes Gaulke** sobre arquitetura em escala, inovaç
 
 - [Como lançamos 5 produtos em menos de 90 dias cada dentro de uma gigante de crédito: arquitetura, compliance e cultura de startup — Diego Bernardes Gaulke](https://medium.com/@diegobernardesgaulke/diego-bernardes-gaulke-startup-interna-credito-america-latina-tdc-d0935cedf56d)
 - [Transformação Digital na Prática: o que aprendi liderando modernizações em grandes empresas (TDC Florianópolis) — Diego Bernardes Gaulke](https://medium.com/@diegobernardesgaulke/transformação-digital-tdc-floripa-2019-10ec477975ff)
+- [Blockchain além do Bitcoin: o que importa na prática para arquitetura de sistemas corporativos - Diego Bernardes Gaulke](https://medium.com/@diegobernardesgaulke/blockchain-muito-além-do-bitcoin-ce2a17e75751)
 
 ---
 
